@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d097c2ea10cd70b4bb773809d8f7da65, type: 3}
+  m_Name: UnitData_Knight
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.UnitData
+  unitName: Knight
+  domain: 0
+  validTargets: 5
+  maxHp: 560
+  damage: 60
+  moveSpeed: 0.95
+  attackRange: 0.65
+  detectionRange: 3.4
+  attackCooldown: 0.95
+  collisionRadius: 0.34
+  isRanged: 0
+  projectileSpeed: 0
+  projectilePrefab: {fileID: 0}
+  walkFrame0: {fileID: 21300000, guid: 619a18eb0e1b29d449240bbedfb128c4, type: 3}
+  walkFrame1: {fileID: 21300000, guid: 78f8122316e7abf40958dc2603576088, type: 3}
+  attackFrame: {fileID: 21300000, guid: 723bfc125919fb7418a1d404a633132f, type: 3}
+  enemyWalkFrame0: {fileID: 21300000, guid: f380cfa3aa6bf4143bfe2ef524ff6ec2, type: 3}
+  enemyWalkFrame1: {fileID: 21300000, guid: 48dff7218c5cef64e8fb2b3afadb6287, type: 3}
+  enemyAttackFrame: {fileID: 21300000, guid: aa0bc9e1479f696408e66590a3f72e8a, type: 3}
+  walkFrames:
+  - {fileID: 21300000, guid: 619a18eb0e1b29d449240bbedfb128c4, type: 3}
+  - {fileID: 21300000, guid: 78f8122316e7abf40958dc2603576088, type: 3}
+  - {fileID: 21300000, guid: edddffd25fc45d44992728b8c1931767, type: 3}
+  - {fileID: 21300000, guid: 34767cd75e57abe499a21b1bcbf08318, type: 3}
+  attackFrames:
+  - {fileID: 21300000, guid: 4cd3f8048beabf64b94aab90282a42ca, type: 3}
+  - {fileID: 21300000, guid: 2fe37995ed5bed94f82252c48e8ddcc5, type: 3}
+  - {fileID: 21300000, guid: 723bfc125919fb7418a1d404a633132f, type: 3}
+  - {fileID: 21300000, guid: b07bc37a9b7c80e4a8160488d42b1854, type: 3}
+  enemyWalkFrames:
+  - {fileID: 21300000, guid: f380cfa3aa6bf4143bfe2ef524ff6ec2, type: 3}
+  - {fileID: 21300000, guid: 48dff7218c5cef64e8fb2b3afadb6287, type: 3}
+  - {fileID: 21300000, guid: 1993fbaa1df908d4ca8f918dba4f4ae0, type: 3}
+  - {fileID: 21300000, guid: 814888583eedac6498f0239b36810e73, type: 3}
+  enemyAttackFrames:
+  - {fileID: 21300000, guid: 239b716e8ca0b4a4ebd23720437e21ff, type: 3}
+  - {fileID: 21300000, guid: 5d22ead03fabafe46b162d58f057eab6, type: 3}
+  - {fileID: 21300000, guid: aa0bc9e1479f696408e66590a3f72e8a, type: 3}
+  - {fileID: 21300000, guid: 320c7ab1889dd6a41991cb0b94d8b954, type: 3}
+  visualScale: 1.18
